@@ -1,3 +1,3 @@
 # win10优化
 
-win10优化小插件包含DefenderControl、win10Apps、wub、驱动精灵单文件版、WinRAR无广告版、win10激活软件
+win10优化小插件包含win10杀毒软件关闭、win10自带软件卸载、win10自动更新关闭、驱动精灵单文件版、WinRAR无广告版、win10激活软件
